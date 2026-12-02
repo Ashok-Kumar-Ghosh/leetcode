@@ -25,6 +25,7 @@
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1051-height-checker) |
 | [1095-find-in-mountain-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1095-find-in-mountain-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -70,6 +71,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -166,6 +168,7 @@
 ## Counting Sort
 |  |
 | ------- |
+| [1051-height-checker](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Simulation
 |  |
@@ -185,6 +188,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1051-height-checker) |
 ## Newton's Method
 |  |
 | ------- |
