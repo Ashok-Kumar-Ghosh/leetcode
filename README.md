@@ -60,6 +60,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1492-the-kth-factor-of-n](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1492-the-kth-factor-of-n) |
 | [1512-number-of-good-pairs](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1512-number-of-good-pairs) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -209,4 +210,12 @@
 |  |
 | ------- |
 | [1095-find-in-mountain-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1095-find-in-mountain-array) |
+## Number Theory
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1492-the-kth-factor-of-n) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
