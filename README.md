@@ -123,6 +123,7 @@
 | [0832-flipping-an-image](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0832-flipping-an-image) |
 | [0977-squares-of-a-sorted-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -164,6 +165,7 @@
 | [1773-count-items-matching-a-rule](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1773-count-items-matching-a-rule) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
 |  |
 | ------- |
