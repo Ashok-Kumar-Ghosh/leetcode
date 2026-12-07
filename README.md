@@ -40,6 +40,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1512-number-of-good-pairs](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1512-number-of-good-pairs) |
+| [1534-count-good-triplets](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1534-count-good-triplets) |
 | [1572-matrix-diagonal-sum](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1732-find-the-highest-altitude](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1732-find-the-highest-altitude) |
 | [1773-count-items-matching-a-rule](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1773-count-items-matching-a-rule) |
@@ -214,6 +215,7 @@
 |  |
 | ------- |
 | [0829-consecutive-numbers-sum](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0829-consecutive-numbers-sum) |
+| [1534-count-good-triplets](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1534-count-good-triplets) |
 ## Ternary Search
 |  |
 | ------- |
