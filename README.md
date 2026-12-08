@@ -63,6 +63,7 @@
 | [0326-power-of-three](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0367-valid-perfect-square) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0507-perfect-number](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0507-perfect-number) |
 | [0728-self-dividing-numbers](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0728-self-dividing-numbers) |
 | [0829-consecutive-numbers-sum](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0829-consecutive-numbers-sum) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
