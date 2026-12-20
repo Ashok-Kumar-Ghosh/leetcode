@@ -195,6 +195,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0344-reverse-string](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0709-to-lower-case) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1773-count-items-matching-a-rule](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1773-count-items-matching-a-rule) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1844-replace-all-digits-with-characters) |
@@ -268,6 +269,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
