@@ -69,6 +69,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0367-valid-perfect-square) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -289,4 +290,8 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0042-trapping-rain-water) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
