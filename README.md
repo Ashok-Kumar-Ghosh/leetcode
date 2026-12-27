@@ -86,6 +86,7 @@
 | [2469-convert-the-temperature](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/2469-convert-the-temperature) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -208,6 +209,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -231,6 +233,7 @@
 | [1389-create-target-array-in-the-given-order](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1389-create-target-array-in-the-given-order) |
 | [1920-build-array-from-permutation](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
