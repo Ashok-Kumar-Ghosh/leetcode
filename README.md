@@ -23,6 +23,7 @@
 | [0162-find-peak-element](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0268-missing-number) |
@@ -68,6 +69,7 @@
 | [0069-sqrtx](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0326-power-of-three) |
@@ -250,6 +252,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0204-count-primes) |
 | [0829-consecutive-numbers-sum](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0829-consecutive-numbers-sum) |
 | [1534-count-good-triplets](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1534-count-good-triplets) |
 ## Ternary Search
@@ -264,6 +267,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0204-count-primes) |
 | [1492-the-kth-factor-of-n](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1492-the-kth-factor-of-n) |
 ## Prime Factorization
 |  |
@@ -297,4 +301,16 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0319-bulb-switcher) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
