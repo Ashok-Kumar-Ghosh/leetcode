@@ -313,4 +313,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0204-count-primes) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
