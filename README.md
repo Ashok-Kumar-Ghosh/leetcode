@@ -131,6 +131,7 @@
 | [0162-find-peak-element](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0367-valid-perfect-square) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -263,6 +264,7 @@
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/0278-first-bad-version) |
 | [1095-find-in-mountain-array](https://github.com/Ashok-Kumar-Ghosh/leetcode/tree/master/1095-find-in-mountain-array) |
 ## Number Theory
 |  |
